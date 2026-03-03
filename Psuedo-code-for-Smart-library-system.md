@@ -1,5 +1,4 @@
-seed books
-seed users with roles (Member, Librarian, Admin)
+### seed users with roles (Member, Librarian, Admin)
 
 LOOP
   prompt login (username, password)
@@ -16,5 +15,21 @@ LOOP
     print "Librarian menu"
   if role == Admin
     print "Admin menu"
+
+### Borrow books
+
+function borrowBook(member, bookId):
+
+book = find book by id
+
+if book not found
+return "Book not found"
+
+if book.status == BORROWED
+return "Book already borrowed"
+
+mark book.status = BORROWED
+return "Borrowed successfully"
+
 
 END LOOP
