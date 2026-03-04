@@ -31,5 +31,26 @@ return "Book already borrowed"
 mark book.status = BORROWED
 return "Borrowed successfully"
 
+### Borrow limits with due dates
+
+define rules:
+  borrowLimit = 3
+  loanDays = 14
+
+function borrowBook(member, bookId, today):
+
+  book = find book by id
+  if book not found -> return "Book not found"
+
+  if member.activeLoansCount >= borrowLimit
+    return "Borrow limit reached"
+
+  dueDate = today + loanDays
+
+  create Loan(book, member, today, dueDate)
+  mark book.status = BORROWED
+
+  return "Borrowed with due date"
+
 
 END LOOP
