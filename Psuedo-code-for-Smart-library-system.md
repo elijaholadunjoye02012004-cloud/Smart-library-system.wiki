@@ -52,5 +52,46 @@ function borrowBook(member, bookId, today):
 
   return "Borrowed with due date"
 
+### reservation feature
+
+function reserveBook(member, bookId, today):
+
+  book = find book by id
+  if book not found -> return "Book not found"
+
+  if book.status == AVAILABLE
+    return "Book available; please borrow"
+
+  if member already reserved this book
+    return "Already reserved"
+
+  create Reservation(book, member, today)
+  mark book.status = RESERVED
+
+  return "Reservation successful"
+
+### prevent borrowing reserved books 
+
+function borrowBook(member, bookId, today):
+
+  book = find book by id
+  if book not found -> return "Book not found"
+
+  if book.status == RESERVED and reservation not by member
+    return "Book reserved"
+
+  if book.status == BORROWED
+    return "Book already borrowed"
+
+  if member.activeLoansCount >= borrowLimit
+    return "Borrow limit reached"
+
+  dueDate = today + loanDays
+  create Loan(book, member, today, dueDate)
+
+  mark book.status = BORROWED
+
+  return "Borrowed successfully"
+
 
 END LOOP
