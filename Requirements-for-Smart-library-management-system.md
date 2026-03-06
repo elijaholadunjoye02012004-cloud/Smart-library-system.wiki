@@ -8,11 +8,24 @@ Console-based SLMS with in-memory storage.
 - Seed data is provided.
 
 ## Functional Requirements
-- Members can log in.
-- Members can search books.
-- Members can borrow books.
+- Members can log in and view active loans.
+- Members can search by title or author.
+- Members can borrow books within limit.
 - Members can return books.
-- Librarians can manage books.
-- Admins can manage users.
+- Members can reserve borrowed books.
+- Librarians can add books.
+- Librarians can update books.
+- Librarians can remove books.
+- Librarians can view catalog.
+- Librarians can view overdue books.
+- Admins can create member accounts.
+- Admins can remove accounts.
+- Admins can configure rules:
+  - Borrow limit
+  - Loan duration
+  - Reservation expiry
+  - Late penalty
+
+
 
 
