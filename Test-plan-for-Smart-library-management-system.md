@@ -20,3 +20,10 @@
 | T10 | FR6 | Update book | Updated fields visible |
 | T11 | FR6 | Remove book | Book removed from catalog |
 | T12 | FR8 | View overdue books | Overdue report displayed |
+| T13 | FR9 | Add user | User appears in list |
+| T14 | FR9 | Remove user | User removed from list |
+| T15 | FR10 | Change borrow limit | Limit enforced |
+| T16 | FR11 | Borrow then return book | Status BORROWED → AVAILABLE |
+| T17 | FR12 | Borrow book | Due date notification printed |
+| T18 | FR12 | Return reserved book | Reservation notification sent |
+
