@@ -32,7 +32,10 @@ Console-based SLMS with in-memory storage.
 - Code is readable and well-structured.
 - Input validation prevents invalid operations.
 
-
-
+## Constraints
+- Borrow limit: 5 books.
+- Reservation expiry: 3 days.
+- Loan period: 14 days.
+- Book status: Available, Borrowed, Reserved.
 
 
