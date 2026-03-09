@@ -93,5 +93,35 @@ function borrowBook(member, bookId, today):
 
   return "Borrowed successfully"
 
+### handling reservations on return 
+
+function returnBook(member, bookId, today):
+
+  loan = find active loan by member and bookId
+  if not found -> return "Loan not found"
+
+  mark loan.returned = true
+
+  if reservations exist for book
+    mark book.status = RESERVED
+    notify next member
+  else
+    mark book.status = AVAILABLE
+
+  return "Return successful"
+
+### add overdue reporting
+
+function getOverdueLoans(today):
+
+  overdue = empty list
+
+  for each loan in loans
+    if loan not returned AND loan.dueDate < today
+      add loan to overdue
+
+  return overdue
+
+
 
 END LOOP
