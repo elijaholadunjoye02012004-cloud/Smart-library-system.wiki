@@ -26,6 +26,13 @@ Console-based SLMS with in-memory storage.
   - Reservation expiry
   - Late penalty
 
+## Non-Functional Requirements
+- System responds within 1 second.
+- Uses object-oriented design.
+- Code is readable and well-structured.
+- Input validation prevents invalid operations.
+
+
 
 
 
