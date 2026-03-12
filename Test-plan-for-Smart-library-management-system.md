@@ -26,4 +26,9 @@
 | T16 | FR11 | Borrow then return book | Status BORROWED → AVAILABLE |
 | T17 | FR12 | Borrow book | Due date notification printed |
 | T18 | FR12 | Return reserved book | Reservation notification sent |
+| T19 | FR5 | Reserve available book | Prompt to borrow instead |
+| T20 | FR5 | Duplicate reservation | "Already reserved." |
+| T21 | NFR2 | Inspect code structure | Proper inheritance used |
+| T22 | NFR4 | Borrow invalid ID | "Book not found." |
+
 
