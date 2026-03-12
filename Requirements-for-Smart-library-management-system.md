@@ -1,41 +1,21 @@
 # SLMS Requirements
 
-## Scope
-Console-based SLMS with in-memory storage.
+## Functional Requirements (FR)
+- FR1: Members can log in and view loans.
+- FR2: Members can search books.
+- FR3: Members can borrow books.
+- FR4: Members can return books.
+- FR5: Members can reserve books.
+- FR6: Librarians manage books.
+- FR7: Librarians view catalog.
+- FR8: Librarians generate overdue report.
+- FR9: Admins manage accounts.
+- FR10: Admins configure rules.
+- FR11: System updates book status automatically.
+- FR12: System sends notifications.
 
-## Assumptions
-- Users authenticate with username/password.
-- Seed data is provided.
-
-## Functional Requirements
-- Members can log in and view active loans.
-- Members can search by title or author.
-- Members can borrow books within limit.
-- Members can return books.
-- Members can reserve borrowed books.
-- Librarians can add books.
-- Librarians can update books.
-- Librarians can remove books.
-- Librarians can view catalog.
-- Librarians can view overdue books.
-- Admins can create member accounts.
-- Admins can remove accounts.
-- Admins can configure rules:
-  - Borrow limit
-  - Loan duration
-  - Reservation expiry
-  - Late penalty
-
-## Non-Functional Requirements
-- System responds within 1 second.
-- Uses object-oriented design.
-- Code is readable and well-structured.
-- Input validation prevents invalid operations.
-
-## Constraints
-- Borrow limit: 5 books.
-- Reservation expiry: 3 days.
-- Loan period: 14 days.
-- Book status: Available, Borrowed, Reserved.
-
-
+## Non-Functional Requirements (NFR)
+- NFR1: Actions complete within 1 second.
+- NFR2: Object-oriented design.
+- NFR3: Readable structure.
+- NFR4: Input validation enforced.
