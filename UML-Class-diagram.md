@@ -1,1 +1,2 @@
-![uml class diagram](https://github.com/user-attachments/assets/817e853e-11cf-40f7-b058-c94a805ec182)
+
+<img width="1920" height="600" alt="UML class (1)" src="https://github.com/user-attachments/assets/7526f7a9-fe6b-4c86-b7ec-100bb508f8d9" />
