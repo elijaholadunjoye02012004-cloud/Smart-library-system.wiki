@@ -24,7 +24,7 @@
 | T13 | FR9 | 1. Login as adam/admin1. 2. Select option 1 (Add user). 3. Enter role "librarian", ID, name, username "newlib", password. | New account appears in user list. | newlib listed as LIBRARIAN. | Pass |
 | T14 | FR9 | 1. Login as adam/admin1. 2. Select option 2 (Remove user). 3. Enter "newlib". | Account no longer in user list. | newlib removed from list. | Pass |
 | T15 | FR10 | 1. Login as adam/admin1. 2. Select option 3 (Update rules). 3. Set borrow limit to 2. 4. Login as member and attempt 3rd borrow. | 3rd borrow blocked. | Third borrow blocked after limit set to 2. | Pass |
-| T16 | FR11 | 1. Login as alice/pass1. 2. Borrow B002 via option 3. 3. Return B002 via option 4. | Status transitions BORROWED → AVAILABLE. | B002 shows AVAILABLE after return. | Pass |
+| T16 | FR11 | 1. Login as alice/pass1. 2. Borrow B002 via option 3. 3. Return B002 via option 4. | Status transitions BORROWED to AVAILABLE. | B002 shows AVAILABLE after return. | Pass |
 | T17 | FR12 | 1. Login as alice/pass1. 2. Select option 3 (Borrow). 3. Enter "B002". | Notification printed with due date. | Due date notification printed. | Pass |
 | T18 | FR12 | 1. Have bob reserve B001. 2. Login as alice/pass1. 3. Return B001 via option 4. | Reservation notification sent to bob. | "Reservation available" notification printed. | Pass |
 | T19 | FR5 | 1. Login as alice/pass1. 2. Select option 5 (Reserve). 3. Enter "B002" (currently AVAILABLE). | "Book is available; please borrow." | "Book is available; please borrow." displayed. | Pass |
